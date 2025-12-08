@@ -1,0 +1,15 @@
+[package]
+name = "graph"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = { version = "0.19.1", features = ["cpu", "cuda", "wgpu", "rocm", "fusion", "ndarray"] }
+burn-cubecl = "0.19.1"
+burn-fusion = "0.19.1"
+bnn = { path = "../bnn" }
+
+
+[lib]
+name = "graph"
+path = "src/lib.rs"

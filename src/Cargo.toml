@@ -1,0 +1,11 @@
+[dependencies]
+bnn = {path = "bnn"}
+
+[package]
+name = "online-graphical-bayesian-learning"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = [".", "bnn", "graph"]
+resolver = "2"
